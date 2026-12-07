@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#07080d">
+<title>LIMARC · 把好奇心喂饱</title>
+<meta name="description" content="Limarc 的个人网站：代码、游戏和一些像素浪漫。工作累了，还能顺手玩一局吃豆人。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%23ffe600'/%3E%3Cpath d='M50 50 L100 26 L100 74 Z' fill='%2307080d'/%3E%3Ccircle cx='50' cy='20' r='6' fill='%2307080d'/%3E%3C/svg%3E">
+<link rel="preload" href="./assets/fonts/PressStart2P.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="./assets/styles.css">
+</head>
+<body>
+<div class="bg-grid" aria-hidden="true"></div>
+<div class="bg-glow" aria-hidden="true"></div>
+<div class="scanlines" aria-hidden="true"></div>
+
+<header class="nav">
+  <a class="brand" href="#top" aria-label="LIMARC 首页">
+    <span class="mini-pac" aria-hidden="true"></span>
+    <span class="brand-text">LIMARC</span>
+  </a>
+  <nav class="nav-links" aria-label="主导航">
+    <a href="#about">关于</a>
+    <a href="#projects">项目</a>
+    <a href="#arcade">游戏厅</a>
+    <a href="#contact" class="nav-cta">联系</a>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- ================= HERO ================= -->
+  <section class="hero">
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="blink-dot"></span> PLAYER 1 · READY</p>
+
+      <h1 class="wordmark" aria-label="LIMARC">
+        <span>L</span><span>I</span><span>M</span><span>A</span><span>R</span><span>C</span>
+      </h1>
+
+      <p class="tagline">写代码，做游戏，<br>顺手把好奇心喂饱。</p>
+      <p class="subline">这里是 Limarc 的数字客厅——关于作品、实验，和一点点像素浪漫。</p>
+
+      <div class="actions">
+        <a class="btn btn-primary" href="#arcade"><span class="btn-icon">▶</span> 开始游戏</a>
+        <a class="btn btn-ghost" href="#about">认识 Limarc</a>
+      </div>
+
+      <ul class="stats">
+        <li><b>∞</b><span>好奇心</span></li>
+        <li><b>01</b><span>玩家</span></li>
+        <li><b>99</b><span>条命</span></li>
+      </ul>
+    </div>
+
+    <div class="hero-art" aria-hidden="true">
+      <div class="cabinet">
+        <div class="cabinet-top"><i></i> LIMARC ARCADE <i></i></div>
+        <div class="cabinet-screen">
+          <div class="screen-maze"></div>
+          <div class="chase">
+            <div class="chase-pack">
+              <svg class="ghost ghost-pink" viewBox="0 0 64 64"><path d="M32 4C16.5 4 4 16.5 4 32v26l7-5 7 5 7-5 7 5 7-5 7 5 7-5 7 5V32C60 16.5 47.5 4 32 4z"/><circle cx="22" cy="29" r="7.5" fill="#fff"/><circle cx="42" cy="29" r="7.5" fill="#fff"/><circle cx="24" cy="30" r="3.2" fill="#1b1b3a"/><circle cx="44" cy="30" r="3.2" fill="#1b1b3a"/></svg>
+              <svg class="ghost ghost-cyan" viewBox="0 0 64 64"><path d="M32 4C16.5 4 4 16.5 4 32v26l7-5 7 5 7-5 7 5 7-5 7 5 7-5 7 5V32C60 16.5 47.5 4 32 4z"/><circle cx="22" cy="29" r="7.5" fill="#fff"/><circle cx="42" cy="29" r="7.5" fill="#fff"/><circle cx="24" cy="30" r="3.2" fill="#1b1b3a"/><circle cx="44" cy="30" r="3.2" fill="#1b1b3a"/></svg>
+              <svg class="ghost ghost-orange" viewBox="0 0 64 64"><path d="M32 4C16.5 4 4 16.5 4 32v26l7-5 7 5 7-5 7 5 7-5 7 5 7-5 7 5V32C60 16.5 47.5 4 32 4z"/><circle cx="22" cy="29" r="7.5" fill="#fff"/><circle cx="42" cy="29" r="7.5" fill="#fff"/><circle cx="24" cy="30" r="3.2" fill="#1b1b3a"/><circle cx="44" cy="30" r="3.2" fill="#1b1b3a"/></svg>
+              <span class="pacman"></span>
+            </div>
+          </div>
+          <div class="screen-hud">
+            <span>1UP <b>LIMARC</b></span>
+            <span>HIGH <b>999999</b></span>
+          </div>
+        </div>
+        <div class="cabinet-bottom">
+          <span class="stick"><i></i></span>
+          <span class="arcade-btns"><i></i><i></i><i></i></span>
+        </div>
+      </div>
+      <p class="cabinet-caption">INSERT COIN <span>·</span> FREE PLAY</p>
+    </div>
+  </section>
+
+  <!-- ================= TICKER ================= -->
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <span>WAKA WAKA</span><span>·</span><span>LIMARC</span><span>·</span><span>EAT CODE REPEAT</span><span>·</span><span>PLAYER ONE</span><span>·</span><span>像素浪漫</span><span>·</span>
+      <span>WAKA WAKA</span><span>·</span><span>LIMARC</span><span>·</span><span>EAT CODE REPEAT</span><span>·</span><span>PLAYER ONE</span><span>·</span><span>像素浪漫</span><span>·</span>
+    </div>
+  </div>
+
+  <!-- ================= ABOUT ================= -->
+  <section id="about" class="section">
+    <div class="section-head reveal">
+      <span class="section-num">01</span>
+      <h2>关于 <em>Limarc</em></h2>
+      <p class="section-kicker">WHO IS PLAYER ONE</p>
+    </div>
+
+    <div class="about-grid">
+      <article class="card about-lead reveal">
+        <p class="big">你好，我是 <b>Limarc</b>。<br>白天和代码打交道，晚上和像素较劲。</p>
+        <p>喜欢把脑子里的怪点子做成能点、能玩、能跑的东西。这个网站也一样：没有复杂的框架，只有手写的 CSS、一个吃豆人，和一个想把事情做得有意思的人。</p>
+        <p class="signature">— 永远选择 Player 1</p>
+      </article>
+
+      <aside class="card facts reveal">
+        <ul>
+          <li><span>身份</span><b>独立开发者</b></li>
+          <li><span>正在</span><b>折腾网页 &amp; 小游戏</b></li>
+          <li><span>信条</span><b>好玩优先，能用第二</b></li>
+          <li><span>状态</span><b class="status"><i></i> ONLINE</b></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ================= PROJECTS ================= -->
+  <section id="projects" class="section">
+    <div class="section-head reveal">
+      <span class="section-num">02</span>
+      <h2>在做的 <em>东西</em></h2>
+      <p class="section-kicker">SELECT YOUR STAGE</p>
+    </div>
+
+    <div class="project-grid">
+      <article class="project reveal">
+        <span class="project-index">01</span>
+        <h3>LIMARC.SITE</h3>
+        <p>你正在看的这个网站。手写 HTML / CSS，吃豆人彩蛋，手机也能顺畅玩。</p>
+        <ul class="tags"><li>HTML</li><li>CSS</li><li>JS</li></ul>
+      </article>
+
+      <article class="project reveal">
+        <span class="project-index">02</span>
+        <h3>像素游戏厅</h3>
+        <p>把开源小游戏收进自己的网站，随点随玩。不用下载，不用注册，打开就是童年。</p>
+        <ul class="tags"><li>H5</li><li>Game</li><li>Embed</li></ul>
+      </article>
+
+      <article class="project reveal">
+        <span class="project-index">03</span>
+        <h3>一些实验</h3>
+        <p>未完成的想法、奇怪的交互、半夜写出来的东西。大部分会失败，但过程很好玩。</p>
+        <ul class="tags"><li>Lab</li><li>WIP</li><li>∞</li></ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- ================= ARCADE ================= -->
+  <section id="arcade" class="section arcade-section">
+    <div class="section-head reveal">
+      <span class="section-num">03</span>
+      <h2>游戏厅 <em>· 吃豆人</em></h2>
+      <p class="section-kicker">PRESS START TO PLAY</p>
+    </div>
+
+    <p class="arcade-intro reveal">工作累了？来一局。方向键或滑动控制，空格暂停。<br class="pc-only"> 手机直接滑画面也能走。</p>
+
+    <div class="arcade-frame reveal">
+      <div class="frame-top">
+        <span class="frame-lights" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="frame-label">INSERT COIN · FREE PLAY</span>
+        <span class="frame-lights" aria-hidden="true"><i></i><i></i><i></i></span>
+      </div>
+
+      <div class="frame-screen">
+        <iframe src="./game/play.html" title="吃豆人 Pac-Man 小游戏" loading="lazy" allow="fullscreen"></iframe>
+      </div>
+
+      <div class="frame-bottom">
+        <p><span class="key">←↑↓→</span> 移动 <span class="sep">/</span> <span class="key">SPACE</span> 暂停</p>
+        <a href="./game/play.html" target="_blank" rel="noopener">全屏玩 ↗</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT ================= -->
+  <section id="contact" class="section contact">
+    <div class="contact-inner reveal">
+      <p class="eyebrow"><span class="blink-dot"></span> NEXT STAGE</p>
+      <h2>下一关，<br><em>一起玩？</em></h2>
+      <p class="contact-copy">有想法、有项目，或者只是想聊聊，都欢迎。看到邮件我会回，除非被幽灵抓走了。</p>
+      <a class="btn btn-primary btn-lg" href="mailto:hello@limarc.dev">hello@limarc.dev</a>
+      <p class="contact-note">把邮箱换成你自己的就行，收信按钮已经接好。</p>
+    </div>
+
+    <div class="contact-ghosts" aria-hidden="true">
+      <svg class="ghost ghost-pink" viewBox="0 0 64 64"><path d="M32 4C16.5 4 4 16.5 4 32v26l7-5 7 5 7-5 7 5 7-5 7 5 7-5 7 5V32C60 16.5 47.5 4 32 4z"/><circle cx="22" cy="29" r="7.5" fill="#fff"/><circle cx="42" cy="29" r="7.5" fill="#fff"/><circle cx="24" cy="30" r="3.2" fill="#1b1b3a"/><circle cx="44" cy="30" r="3.2" fill="#1b1b3a"/></svg>
+      <svg class="ghost ghost-cyan" viewBox="0 0 64 64"><path d="M32 4C16.5 4 4 16.5 4 32v26l7-5 7 5 7-5 7 5 7-5 7 5 7-5 7 5V32C60 16.5 47.5 4 32 4z"/><circle cx="22" cy="29" r="7.5" fill="#fff"/><circle cx="42" cy="29" r="7.5" fill="#fff"/><circle cx="24" cy="30" r="3.2" fill="#1b1b3a"/><circle cx="44" cy="30" r="3.2" fill="#1b1b3a"/></svg>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p>© <span id="year">2026</span> LIMARC</p>
+  <p class="footer-mid">EAT · CODE · REPEAT</p>
+  <p>Built with 手写代码 &amp; 一点像素浪漫</p>
+</footer>
+
+<script src="./assets/app.js"></script>
+</body>
+</html>
