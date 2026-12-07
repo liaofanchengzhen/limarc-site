@@ -1,5 +1,7 @@
 # LIMARC.SITE
 
+在线预览：<https://liaofanchengzhen.github.io/limarc-site/>
+
 Limarc 的个人网站：暗色街机风 + 吃豆人小游戏。
 
 ## 预览
